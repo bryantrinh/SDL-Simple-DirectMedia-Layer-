@@ -1,0 +1,4 @@
+{
+  "passed": true,
+  "output": "gcc -O2 -Isrc/events src/events/SDL_events.c src/events/SDL_mouse.c src/events/SDL_keyboard.c test/testqueueoverflow.c -o testqueueoverflow\n./testqueueoverflow\nStarting SDL Event Queue Coalescing and Overflow Test...\nQueue size after 10,000 mouse motions: 1 (expected: 1)\nTotal queue size after keyboard and click events: 103 (expected: 103)\nCoalesced mouse motion verified: final pos (19998, 29997)\nAll 100 keyboard events verified in correct order.\nMouse click events verified without dropping or coalescing.\nQueue overflow protection verified successfully.\nTest finished successfully in 0.00 ms (latency per event is sub-millisecond).\nTESTS PASSED SUCCESSFULLY!\nrm -f testqueueoverflow\n"
+}
